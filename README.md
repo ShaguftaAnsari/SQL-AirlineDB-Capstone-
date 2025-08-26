@@ -27,7 +27,7 @@ Usage Instructions:
 •	Each query is designed to address a specific business question or data manipulation task in the airline domain.
 
 •	Users can run these queries on the airline database  to validate results, adapt for similar datasets, or extend with additional analytical questions.
-Excess database from: https://www.skillovilla.com/playground/sql?exerciseId=0181e251-6ea8-4595-ae2b-0c690119f8db
+Access database from: https://www.skillovilla.com/playground/sql?exerciseId=0181e251-6ea8-4595-ae2b-0c690119f8db
 
 Learning Outcomes:
 
